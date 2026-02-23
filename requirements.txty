@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+spacy
+pdfminer.six
+bcrypt
+sqlalchemy
+psycopg2-binary
+matplotlib
+plotly
